@@ -8,30 +8,43 @@ Skill para transformar relatórios **GenAI Protection**, do Acronis Cyber Protec
 
 **Versão 1.1.0:** [Baixar Acronis - Relatório Executivo GenAI Generic V1.1.0](https://github.com/Acronis-SND-Cloud-Labs/acronis-relatorio-executivo-genai-generic/releases/download/v1.1.0/Acronis-Relatorio-Executivo-GenAI-Generic-v1.1.0.zip)
 
-> **Atenção:** o link acima só funcionará depois da publicação da Release `v1.1.0` com o arquivo `Acronis-Relatorio-Executivo-GenAI-Generic-v1.1.0.zip` anexado em **Assets**. Utilize o ZIP anexado à Release, não os arquivos automáticos *Source code*.
+Baixe o **ZIP anexado em Assets** na [Release V1.1.0](https://github.com/Acronis-SND-Cloud-Labs/acronis-relatorio-executivo-genai-generic/releases/tag/v1.1.0), e não os arquivos automáticos **Source code** do GitHub.
 
-[Consultar as Releases](https://github.com/Acronis-SND-Cloud-Labs/acronis-relatorio-executivo-genai-generic/releases)
+## Instalar a Skill no Microsoft Copilot
 
-## 1. Preparar os relatórios no Acronis
+**Pré-requisitos:** acesso ao **Microsoft Copilot (Premium)** e permissão para abrir **Agentes e Habilidades**. A funcionalidade não está disponível no Copilot Chat básico, conforme a documentação da Microsoft.
 
-1. Entre no **Acronis Cyber Protect Cloud** e localize a área **Reports**.
+1. Baixe o arquivo ZIP da seção **Download**. Não é necessário descompactá-lo para o carregamento.
+2. Abra o **Microsoft Copilot** e vá para a **Página Inicial**.
+3. Na área **Agentes**, abra **Mais agentes** (a documentação da Microsoft orienta clicar com o botão direito em **Agentes**).
+4. No menu **Adicionar**, selecione **Carregar habilidade**.
+5. Selecione o ZIP `Acronis-Relatorio-Executivo-GenAI-Generic-v1.1.0.zip`.
+6. Confira o nome e a descrição apresentados e clique em **Salvar**.
+7. Abra a habilidade instalada e revise as instruções e os arquivos incluídos.
+
+**Documentação oficial Microsoft:** [Criar e editar habilidades com o Copilot](https://support.microsoft.com/pt-br/microsoft-365-copilot/create-edit-skills-copilot).
+
+> **Observação:** se a opção **Carregar habilidade** não aparecer, confirme os pré-requisitos e as permissões com o administrador do Microsoft 365. A disponibilidade da interface pode variar.
+
+## Preparar os relatórios no Acronis
+
+1. Acesse o **Acronis Cyber Protect Cloud** e localize a área **Reports**.
 2. Selecione o relatório **GenAI Protection** e o período de coleta desejado.
-3. Exporte preferencialmente o mesmo relatório em **Excel (.xlsx)** e **PDF (.pdf)**.
-4. Confirme que ambos se referem ao mesmo cliente e período antes de enviá-los à Skill.
+3. Exporte, preferencialmente, o mesmo relatório em **Excel (.xlsx)** e **PDF (.pdf)**.
+4. Confira se ambos se referem ao mesmo cliente e período antes de enviá-los à Skill.
 
-Consulte a documentação oficial **Reports – Cyber Protect Cloud Console – User Guide** da versão do console em uso para confirmar o procedimento de exportação e os formatos disponíveis.
+Consulte a documentação oficial **Reports - Cyber Protect Cloud Console - User Guide** da versão do console em uso para confirmar o procedimento de exportação e os formatos disponíveis.
 
 O **Excel** é a fonte quantitativa principal; o **PDF** complementa identificação do cliente, período, data de geração e campos ausentes. A Skill também aceita somente um dos formatos quando for o único disponível.
 
-## 2. Instalar e utilizar a Skill
+## Utilizar a Skill
 
-1. Baixe o ZIP da versão 1.1.0 na seção **Download**.
-2. Instale a Skill na interface de Skills disponível em seu Copilot, conforme a documentação da Microsoft para o ambiente utilizado.
-3. Forneça o relatório GenAI Protection em Excel e, quando disponível, o PDF correspondente.
-4. Solicite: **“Gere o relatório executivo GenAI Protection com a Skill Generic, mantendo fidelidade aos dados e 17 slides.”**
-5. Revise os indicadores da apresentação com os documentos originais antes de distribuí-la.
+1. No Microsoft Copilot, selecione a Skill instalada.
+2. Anexe o Excel e/ou PDF do relatório GenAI Protection.
+3. Solicite a geração da apresentação executiva em PowerPoint.
+4. Confira os dados, os 17 slides, os gráficos e o período de coleta antes de distribuir o resultado.
 
-## 3. Estrutura da apresentação
+## Estrutura da apresentação
 
 | Slide | Conteúdo |
 |---|---|
@@ -41,51 +54,38 @@ O **Excel** é a fonte quantitativa principal; o **PDF** complementa identifica�
 | 4 | O que o Acronis GenAI Protection monitora |
 | 5 | Resumo executivo |
 | 6 | Visitas por aplicação |
-| 7 | Dispositivos |
-| 8 | Inventário de aplicações |
-| 9 | Série diária |
-| 10 | Dados sensíveis |
-| 11 | Injeção de prompt |
-| 12 | Servidores MCP |
-| 13 | Processos e usuários |
-| 14 | Indicadores complementares |
-| 15 | Síntese numérica |
+| 7 a 15 | Indicadores técnicos do relatório |
 | 16 | Glossário: termos usados neste relatório |
-| 17 | Encerramento: “Obrigado!” |
+| 17 | Encerramento: Obrigado! |
 
-## 4. Regras principais
+## Regras principais
 
-- **Período:** utilizar exclusivamente o período de coleta registrado nos arquivos fornecidos; não presumir uma duração fixa.
-- **Fidelidade:** não inventar números, completar lacunas por suposição ou atribuir riscos e incidentes ao cliente.
-- **Reconciliação:** comparar totais e detalhes, sem dupla contagem nem escolha arbitrária entre fontes divergentes.
-- **Conceitos:** preservar as explicações de Shadow AI, DLP, injeção de prompt e MCP nos slides conceituais.
-- **Layout:** identidade genérica, com barra azul-marinho à esquerda, sem logotipos ou contatos institucionais.
-- **Formato:** números e datas em pt-BR; gráficos e textos editáveis.
-- **Entrega:** apresentação PowerPoint 16:9 com exatamente 17 slides, sem notas do apresentador, comentários ou anotações ocultas.
+- Utilizar exclusivamente o **período de coleta registrado nos arquivos fornecidos**, sem duração fixa presumida.
+- Preservar a fidelidade aos dados de origem, sem inferir riscos, causas, incidentes ou recomendações.
+- Manter números, percentuais e rótulos em **pt-BR**.
+- Preservar gráficos e textos editáveis sempre que aplicável.
+- Aplicar identidade visual genérica, sem logotipos institucionais.
+- Não inserir notas ou comentários nos slides.
+- Validar os 17 slides e reconciliar os indicadores com as fontes antes da entrega.
 
-## 5. Estrutura do projeto
+## Estrutura do projeto
 
 ```text
-acronis-relatorio-executivo-genai-generic/
-├── SKILL.md
-├── agents/
-│   └── ui_metadata.yaml
-└── references/
-    ├── conceitos.md
-    ├── design.md
-    ├── formatacao-ptbr.md
-    ├── qa.md
-    ├── slides.md
-    └── validacao.md
+SKILL.md
+agents/
+  ui_metadata.yaml
+references/
+  conceitos.md
+  design.md
+  formatacao-ptbr.md
+  qa.md
+  slides.md
+  validacao.md
 ```
 
-O `README.md` documenta o repositório; o pacote de instalação contém os arquivos necessários à Skill.
+## Versionamento
 
-## 6. Versionamento
+- **V1.1.0:** estrutura de 17 slides, contextualização conceitual e consolidação das regras técnicas.
+- **V1.0.0:** versão inicial da Skill Generic.
 
-| Versão | Principais características |
-|---|---|
-| **V1.1.0** | 17 slides; nova sequência; explicações conceituais e glossário; slide 4 com quatro cartões; período documental; encerramento genérico. |
-| V1.0.0 | Versão inicial Generic, com 16 slides. |
-
-**Publicação:** a versão 1.1.0 deve ser publicada como uma nova Release, mantendo a V1.0.0 disponível para referência.
+Consulte as [Releases](https://github.com/Acronis-SND-Cloud-Labs/acronis-relatorio-executivo-genai-generic/releases) para obter o pacote publicado.
