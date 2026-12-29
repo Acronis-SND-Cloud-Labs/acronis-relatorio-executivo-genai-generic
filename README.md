@@ -16,10 +16,10 @@ Baixe o **ZIP anexado em Assets** na [Release V1.1.0](https://github.com/Acronis
 
 1. Baixe o arquivo ZIP da seção **Download**. Não é necessário descompactá-lo para o carregamento.
 2. Abra o **Microsoft Copilot** e vá para a **Página Inicial**.
-3. Na área **Agentes**, abra **Mais agentes** (a documentação da Microsoft orienta clicar com o botão direito em **Agentes**).
-4. No menu **Adicionar**, selecione **Carregar habilidade**.
+3. Na área **Agentes**, abra **Mais agentes e plugins**.
+4. No menu **Adicionar**, selecione **Upload**.
 5. Selecione o ZIP `Acronis-Relatorio-Executivo-GenAI-Generic-v1.1.0.zip`.
-6. Confira o nome e a descrição apresentados e clique em **Salvar**.
+6. Confira o nome e a descrição apresentados e clique em **Carregar**.
 7. Abra a habilidade instalada e revise as instruções e os arquivos incluídos.
 
 **Documentação oficial Microsoft:** [Criar e editar habilidades com o Copilot](https://support.microsoft.com/pt-br/microsoft-365-copilot/create-edit-skills-copilot).
