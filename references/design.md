@@ -1,0 +1,2 @@
+# Identidade genérica
+Formato 16:9. Fundo cinza muito claro, barra azul-marinho vertical integral à esquerda, títulos azul-marinho e cartões cinza-claro. Sem logotipos, borda laranja institucional, contatos, modelos SND ou parceiros. Slides 3 e 4 seguem a hierarquia e a composição das referências, mas sem marcas institucionais. Slide 4 com grade 2x2, ícones circulares azul/laranja/amarelo/azul-escuro e texto fiel. Slide 17 usa a mesma barra à esquerda e apenas 'Obrigado!'. Gráficos e textos editáveis; rodapé discreto com período documental.

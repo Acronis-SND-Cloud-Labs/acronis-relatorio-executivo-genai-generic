@@ -1,0 +1,2 @@
+# Checklist QA
+Confirmar exatamente 17 slides e sequência de slides.md. Conferir textos fixos dos slides 3, 4 e 16, em especial a grade 2x2 do slide 4. Confirmar resumo executivo no 5 e visitas no 6. Validar ausência de logos e de referência a duração fixa. Conferir dados e reconciliação, paginação N / 17, rótulos pt-BR, gráficos editáveis, ausência de notas/comentários e inspeção visual de todos os slides após edição final.

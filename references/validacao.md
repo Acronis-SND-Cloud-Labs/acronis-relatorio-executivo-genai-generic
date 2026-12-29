@@ -1,0 +1,2 @@
+# Validação dos dados
+Excel principal, PDF complementar. Conferir todas as abas, células, filtros, unidades, denominadores, agregados e detalhes; nunca dupla contagem. Registrar evidência temporária (arquivo, aba/célula ou página, fórmula e divergência) fora do PPTX. Não escolher arbitrariamente fonte divergente. Zero comprovado é diferente de dado ausente. Não inferir valores, datas, cliente, duração ou servidores MCP.
